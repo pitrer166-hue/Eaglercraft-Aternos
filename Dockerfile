@@ -5,7 +5,7 @@ WORKDIR /app
 
 # Install dependencies (only production packages: ws)
 COPY package*.json ./
-RUN npm install --omit=dev
+RUN npm install --omit=dev --legacy-peer-deps
 
 # Copy application source
 COPY server.js ./
